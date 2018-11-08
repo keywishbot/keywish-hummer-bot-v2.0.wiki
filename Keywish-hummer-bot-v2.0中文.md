@@ -1,0 +1,36 @@
+
+# Hummer-bot 
+![](https://github.com/keywish/keywish-hummer-bot-v2.0/blob/master/hummer_bot2.0.jpg)
+
+# 元器件列表
+![](https://github.com/keywish/keywish-hummer-bot-v2.0/blob/master/ComponentList.png)
+
+# 产品介绍
+Hummer-Bot是一款多功能汽车，它是基于Arduino UNO和L298N电机驱动模块。可自由安装伺服、超声波、红外避障、红外跟踪等各种传感器模块，可自动跟踪避障，支持多种遥控方式:红外遥控、蓝牙APP、PS2手柄(可选)。我们将提供CD最好的教程，包括程序和代码，把你带到机器人汽车世界。它是电子爱好者、制造商和Arduino爱好者的最佳选择。
+# 产品特性
+* 3通道红外跟踪模块</br>
+* 2套红外避障模块</br>
+* 伺服超声避障</br>
+* 2通道直流电机驱动</br>
+* 2块可充电锂电池:3000mZh/3.7v，电池寿命更长</br>
+* 实时电池功率检测</br>
+* 红外遥控</br>
+* 蓝牙app控件</br>
+* PS2句柄控件(可选)</br>
+
+# 购买链接
+* [亚马逊]( https://www.amazon.com/dp/B07CFX53W4) </br>
+* [速卖通]( https://www.aliexpress.com/store/product/Smart-Cars-for-Arduino-UNO-R3-Super-Starter-Kit-APP-RC-Remote-Control-Ultrasonic-Bluetooth-Module/3269016_32920074010.html)
+# 视频链接
+* [元器件介绍](https://www.youtube.com/watch?v=xoyr-iGFl1g) </br>
+* [功能演示](https://www.youtube.com/watch?v=1qj2kNGm4S0) </br>
+* [产品组装](https://www.youtube.com/watch?v=fuo3Ugoi9Cs) </br>
+# 资料下载方法
+![](https://github.com/keywish/keywish-hummer-bot-v2.0/blob/master/Download_instructions.jpg)
+* 资料下载地址: https://github.com/keywish/keywish-hummer-bot-v2.0
+![](https://github.com/keywish/keywish-hummer-bot-v2.0)
+# 联系我们
+* 技术支持邮箱: abbott@emakefun.com</br>
+* 售后邮箱: cici@keywish-robot.com</br>
+
+
