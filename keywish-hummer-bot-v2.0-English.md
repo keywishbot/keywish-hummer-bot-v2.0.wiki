@@ -30,6 +30,6 @@ Hummer-Bot is a multi-function car, it is based on the Arduino UNO and the L298N
 * The latest information download address: https://github.com/keywish/keywish-hummer-bot-v2.0
 ![](https://github.com/keywish/keywish-hummer-bot-v2.0)
 # Please Contact Us
-* Technical support email: abbott@emakefun.com</br>  
+* Technical support email: abbott@keywish-robot.com     
 * Sales email: cici@keywish-robot.com</br>  
 
