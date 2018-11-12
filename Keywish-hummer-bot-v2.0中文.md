@@ -30,7 +30,7 @@ Hummer-Bot是一款多功能汽车，它是基于Arduino UNO和L298N电机驱动
 * 资料下载地址: https://github.com/keywish/keywish-hummer-bot-v2.0
 ![](https://github.com/keywish/keywish-hummer-bot-v2.0)
 # 联系我们
-* 技术支持邮箱: abbott@emakefun.com</br>
+* 技术支持邮箱: abbott@keywish-robot.com  
 * 售后邮箱: cici@keywish-robot.com</br>
 
 
