@@ -2,9 +2,6 @@
 # Hummer-bot 
 ![](https://github.com/keywish/keywish-hummer-bot-v2.0/blob/master/hummer_bot2.0.jpg)
 
-# 元器件列表
-![](https://github.com/keywish/keywish-hummer-bot-v2.0/blob/master/ComponentList.png)
-
 # 产品介绍
    Hummer-Bot是一款多功能可编程智能小车，主控板采用Arduino UNO板，电机驱动采用L298N电机驱动模块。可自由安装舵机、超声波避障模块、红外避障模块、红外循迹模块等各种传感器模块，可自动循迹，避障，支持多种遥控方式:红外遥控、蓝牙APP、PS2手柄(可选)。配套完整的资料，包括程序源码、安装教程，使用说明和配套APP，把你带到机器人汽车世界。Hummer-Bot是电子爱好者、制造商和Arduino爱好者的最佳选择。
 # 产品特性
